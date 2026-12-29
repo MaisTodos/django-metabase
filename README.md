@@ -2,7 +2,7 @@
 
 Atualize o seu arquivo de requirements com a versão que quiser do django-metabase
 ```requirements.txt
-git+https://github.com/MaisTodos/django-metabase@v1.1
+git+https://github.com/MaisTodos/django-metabase@v1.4
 ```
 
 Depois, você precisa configurar o seu settings, com o setup básico do metabase
